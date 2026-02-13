@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Valentine ❤️</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    color:white;
+    text-align:center;
+    overflow-x:hidden;
+}
+
+.container{
+    padding:40px 20px;
+}
+
+h1{
+    font-size:40px;
+    margin-top:40px;
+}
+
+button{
+    padding:12px 25px;
+    font-size:18px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    margin:10px;
+    transition:0.3s;
+}
+
+.yes{
+    background:white;
+    color:#ff4d6d;
+}
+
+.no{
+    background:#ff4d6d;
+    color:white;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+.hidden{
+    display:none;
+}
+
+.story{
+    max-width:800px;
+    margin:auto;
+    font-size:18px;
+    line-height:1.8;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Will You Be My Valentine? ❤️</h1>
+
+    <button class="yes" onclick="showStory()">Yes 💖</button>
+    <button class="no" onclick="moveButton(this)">No 😜</button>
+
+    <div id="storySection" class="hidden">
+        <h1>Our Beautiful Journey ✨</h1>
+
+        <div class="story">
+            <p>
+            From the very first moment our paths crossed, something inside me felt different. 
+            I didn’t know what it was at that time — maybe destiny, maybe coincidence, or maybe 
+            just a beautiful beginning written quietly by the universe.
+            </p>
+
+            <p>
+            You walked into my life like a soft sunrise after a long night. Calm. Warm. 
+            Unexpectedly magical. I never believed that someone could become so important 
+            in such a short time. But here you are — slowly becoming my comfort place, 
+            my favorite notification, my safest thought before I sleep.
+            </p>
+
+            <p>
+            Every conversation with you feels like a chapter of a love story I never 
+            planned but always needed. Your smile feels like peace. Your words feel 
+            like home. Even your silence carries meaning that my heart somehow understands.
+            </p>
+
+            <p>
+            Sometimes I wonder how life changes so beautifully without warning. 
+            One ordinary day, you meet someone… and suddenly nothing feels ordinary anymore.
+            The world looks softer. Songs feel deeper. And your heart starts beating 
+            with a quiet hope you never knew existed.
+            </p>
+
+            <p>
+            If love is about caring without conditions, about choosing someone every 
+            single day, about protecting their happiness like it’s your own — then 
+            I think I’m already there. Because your happiness matters to me more than 
+            my ego. Your smile matters more than my pride.
+            </p>
+
+            <p>
+            I don’t promise perfection. I don’t promise a fairytale without storms. 
+            But I promise loyalty. I promise effort. I promise that when life gets hard, 
+            I won’t run. I’ll stay. I’ll fight. I’ll grow with you.
+            </p>
+
+            <p>
+            And today, on this special Valentine’s Day, I just want to say —
+            Thank you for existing. Thank you for being you. Thank you for making 
+            my world a little brighter without even trying.
+            </p>
+
+            <p>
+            If this is just the beginning, then I’m already excited for every page 
+            we are about to write together. Every laugh. Every silly fight. 
+            Every late-night talk. Every dream we build side by side.
+            </p>
+
+            <p>
+            So here I am… not just asking you to be my Valentine for a day, 
+            but hoping you’ll be my person for a lifetime.
+            </p>
+
+            <h2 style="margin-top:40px;">Your Shivu 💌<br>Much Loveee ❤️</h2>
+
+        </div>
+    </div>
+</div>
+
+<script>
+function showStory(){
+    document.getElementById("storySection").classList.remove("hidden");
+}
+
+function moveButton(button){
+    button.style.position = "absolute";
+    button.style.top = Math.random() * window.innerHeight + "px";
+    button.style.left = Math.random() * window.innerWidth + "px";
+}
+</script>
+
+</body>
+</html>
